@@ -285,3 +285,30 @@ img { display: block; max-width: 100%; }
   color: var(--azul);
   font-size: .69rem;
 }
+
+.filtro {
+  display: grid;
+  flex: none;
+  gap: .2rem;
+  color: var(--suave);
+  font-size: .72rem;
+}
+
+.filtro select {
+  min-height: 2.35rem;
+  max-width: 100%;
+  padding: .3rem .45rem;
+  border: 1px solid var(--borda);
+  border-radius: .4rem;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+}
+
+.resultadoFiltro {
+  color: var(--suave);
+  font-size: .75rem;
+  margin-bottom: .65rem;
+}
+
+.resultadoFiltro:empty { margin: 0; }

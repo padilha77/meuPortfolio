@@ -20,3 +20,29 @@ temaBtn.addEventListener("click", () => {
     // A alternância continua disponível quando o armazenamento está bloqueado.
   }
 });
+
+const cards = [...document.querySelectorAll(".projetos .card")];
+const projetos = cards.map(card => ({
+  card,
+  tecnologias: [...card.querySelectorAll(".tags li")].map(tag => tag.textContent)
+}));
+const filtro = document.getElementById("tecnologia");
+const resultado = document.getElementById("resultadoFiltro");
+const tecnologias = [...new Set(projetos.flatMap(projeto => projeto.tecnologias))];
+tecnologias.sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+for (const tecnologia of tecnologias) {
+  filtro.add(new Option(tecnologia, tecnologia));
+}
+
+filtro.addEventListener("change", () => {
+  let total = 0;
+  for (const projeto of projetos) {
+    const exibir = !filtro.value || projeto.tecnologias.includes(filtro.value);
+    projeto.card.hidden = !exibir;
+    if (exibir) total += 1;
+  }
+  resultado.textContent = total === 1 ? "1 projeto encontrado" : total + " projetos encontrados";
+});
+
+document.getElementById("filtroProjetos").hidden = false;
