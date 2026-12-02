@@ -67,12 +67,12 @@ for (const card of cards) {
     tituloDetalhes.textContent = titulo;
     estadoDetalhes.textContent = card.querySelector(".estadoProjeto")?.textContent ?? "";
     estadoDetalhes.hidden = !estadoDetalhes.textContent;
-    detalhes.scrollTop = 0;
     textoDetalhes.textContent = card.querySelector(".descricaoCard").textContent;
     tagsDetalhes.replaceChildren(...[...card.querySelectorAll(".tags li")].map(tag => tag.cloneNode(true)));
     imagemDetalhes.replaceChildren(card.querySelector("template").content.cloneNode(true));
     linkDetalhes.href = card.querySelector(".repositorio").href;
     detalhes.showModal();
+    detalhes.scrollTop = 0;
   });
   card.appendChild(botao);
 }

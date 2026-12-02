@@ -106,7 +106,7 @@ img { display: block; max-width: 100%; }
 
 .hero {
   background: radial-gradient(ellipse at 83% 35%, var(--brilho), transparent 59%);
-  padding-block: clamp(3.2rem, 8vw, 6rem) clamp(2.5rem, 6vw, 4rem);
+  padding-block: clamp(3.2rem, 6vw, 5rem) clamp(2rem, 5vw, 3.5rem);
 }
 
 .heroGrade {
@@ -137,9 +137,11 @@ img { display: block; max-width: 100%; }
 .hero h1 {
   margin-block: .8rem 1rem;
   font: 700 clamp(2.8rem, 7.4vw, 5.75rem)/.96 var(--titulo);
-  letter-spacing: -.075em;
+  letter-spacing: -.065em;
   text-wrap: balance;
 }
+
+.hero h1 span { color: var(--azul); }
 
 .cargo { color: var(--azul); font: 600 clamp(.95rem, 2vw, 1.15rem)/1.4 var(--mono); }
 .resumo { max-width: 52ch; margin-top: .65rem; color: var(--suave); }
