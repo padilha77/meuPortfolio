@@ -159,3 +159,52 @@ img { display: block; max-width: 100%; }
   object-position: center 42%;
   border-radius: .58rem .58rem 2.5rem .58rem;
 }
+
+.acoes, .redes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+}
+
+.acoes { margin-top: 1.45rem; gap: 1rem; }
+
+.botaoPrincipal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding: .65rem .9rem;
+  border: 1px solid var(--azul);
+  border-radius: .4rem;
+  background: var(--azul);
+  color: var(--sobre-azul);
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.botaoPrincipal:hover { background: var(--superficie-ativa); color: var(--azul); }
+
+.redes a {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  aspect-ratio: 1;
+  color: var(--suave);
+  border: 1px solid var(--borda);
+  border-radius: .4rem;
+}
+
+.redes a:hover { color: var(--azul); border-color: var(--azul); }
+.redes svg { width: .95rem; fill: currentColor; }
+
+.citacao {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--azul);
+  border-radius: 0 .45rem .45rem 0;
+  background: var(--superficie);
+  font-size: clamp(.82rem, 1.8vw, .95rem);
+}
+
+.frase em { color: var(--azul); font-style: normal; font-weight: 600; }
