@@ -458,3 +458,7 @@ img { display: block; max-width: 100%; }
   html { scroll-behavior: auto; }
   .card { transition: none; }
 }
+
+.detalhesProjeto #estadoDetalhes { color: var(--azul); margin-top: .3rem; }
+
+html:has(dialog[open]) { overflow: hidden; }

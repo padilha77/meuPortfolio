@@ -49,6 +49,7 @@ document.getElementById("filtroProjetos").hidden = false;
 
 const detalhes = document.getElementById("detalhesProjeto");
 const tituloDetalhes = document.getElementById("tituloDetalhes");
+const estadoDetalhes = document.getElementById("estadoDetalhes");
 const textoDetalhes = document.getElementById("textoDetalhes");
 const tagsDetalhes = document.getElementById("tagsDetalhes");
 const imagemDetalhes = document.getElementById("imagemDetalhes");
@@ -64,6 +65,9 @@ for (const card of cards) {
   botao.setAttribute("aria-haspopup", "dialog");
   botao.addEventListener("click", () => {
     tituloDetalhes.textContent = titulo;
+    estadoDetalhes.textContent = card.querySelector(".estadoProjeto")?.textContent ?? "";
+    estadoDetalhes.hidden = !estadoDetalhes.textContent;
+    detalhes.scrollTop = 0;
     textoDetalhes.textContent = card.querySelector(".descricaoCard").textContent;
     tagsDetalhes.replaceChildren(...[...card.querySelectorAll(".tags li")].map(tag => tag.cloneNode(true)));
     imagemDetalhes.replaceChildren(card.querySelector("template").content.cloneNode(true));
