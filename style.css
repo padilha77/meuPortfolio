@@ -279,3 +279,9 @@ img { display: block; max-width: 100%; }
   font-size: .71rem;
   font-weight: 500;
 }
+
+.estadoProjeto {
+  margin-right: auto;
+  color: var(--azul);
+  font-size: .69rem;
+}
