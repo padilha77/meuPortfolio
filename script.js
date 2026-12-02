@@ -81,3 +81,13 @@ detalhes.addEventListener("click", evento => {
     detalhes.close();
   }
 });
+
+for (const atalho of document.querySelectorAll("[data-tecnologia]")) {
+  atalho.disabled = false;
+  atalho.addEventListener("click", () => {
+    filtro.value = atalho.dataset.tecnologia;
+    filtro.dispatchEvent(new Event("change"));
+    filtro.focus({ preventScroll: true });
+    document.getElementById("projetos").scrollIntoView();
+  });
+}

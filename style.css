@@ -361,3 +361,32 @@ img { display: block; max-width: 100%; }
 
 .amostra strong { color: var(--azul); font-size: 1.05rem; }
 .descricaoExtra { margin-top: .85rem; }
+
+.sobre {
+  display: grid;
+  grid-template-columns: minmax(9rem, .65fr) minmax(0, 1.35fr);
+  gap: 1.5rem;
+  border-top: 1px solid var(--borda);
+}
+
+.sobreTexto {
+  display: grid;
+  gap: .85rem;
+  color: var(--suave);
+}
+
+.skills { margin-top: .25rem; }
+.skills li:has(button) { padding: 0; }
+
+.skills button {
+  display: block;
+  width: 100%;
+  padding: .12rem .42rem;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  font-weight: inherit;
+}
+
+.skills button:not(:disabled):hover { text-decoration: underline; }
+.skills button:disabled { cursor: inherit; }
