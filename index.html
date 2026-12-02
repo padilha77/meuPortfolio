@@ -61,6 +61,50 @@
 
         <blockquote class="conteiner citacao"><p class="frase">Primeiro, resolva o problema. Depois, escreva o <em>código</em>.</p></blockquote>
 
+
+        <section id="projetos" class="conteiner secao" aria-labelledby="tituloProjetos">
+            <div class="cabecalhoSecao">
+                <div>
+                    <h2 id="tituloProjetos">Projetos</h2>
+                    <p class="introSecao">Projetos web e desktop, com acesso ao código-fonte.</p>
+                </div>
+            </div>
+            <div class="projetos">
+                <article class="card" id="portfolio">
+                    <div class="cabecalhoCard">
+                        <h3>Este portfólio</h3>
+                        <a class="repositorio" href="https://github.com/padilha77/meuPortfolio" target="_blank" rel="noopener" aria-label="GitHub: Este portfólio" title="Ver no GitHub"><span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                    <p class="descricaoCard">Site pessoal desenvolvido em HTML, CSS e JavaScript, com fundo animado de estrelas.</p>
+                </article>
+                <article class="card" id="financeflow">
+                    <div class="cabecalhoCard">
+                        <h3>FinanceFlow</h3>
+                        <a class="repositorio" href="https://github.com/padilha77/financeFlow" target="_blank" rel="noopener" aria-label="GitHub: FinanceFlow" title="Ver no GitHub"><span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="tags" aria-label="Tecnologias"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>JUnit</li><li>JavaScript</li></ul>
+                    <p class="descricaoCard">Sistema full stack de controle financeiro pessoal, desenvolvido com Java, Spring Boot e PostgreSQL. Possui API REST, dashboard interativo e testes automatizados.</p>
+                </article>
+                <article class="card" id="calculadora">
+                    <div class="cabecalhoCard">
+                        <h3>Calculadora JavaFX</h3>
+                        <a class="repositorio" href="https://github.com/padilha77/calculadoraIOS" target="_blank" rel="noopener" aria-label="GitHub: Calculadora JavaFX" title="Ver no GitHub"><span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="tags" aria-label="Tecnologias"><li>Java</li><li>JavaFX</li><li>BigDecimal</li></ul>
+                    <p class="descricaoCard">Calculadora desktop inspirada no iOS, com suporte a teclado, porcentagens e operações encadeadas.</p>
+                </article>
+                <article class="card" id="assistOS">
+                    <div class="cabecalhoCard">
+                        <h3>AssistOS</h3>
+                        <a class="repositorio" href="https://github.com/padilha77/assistOS" target="_blank" rel="noopener" aria-label="GitHub: AssistOS" title="Ver no GitHub"><span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="tags" aria-label="Tecnologias"><li>Java</li><li>POO</li><li>Collections</li></ul>
+                    <p class="descricaoCard"><strong>Em desenvolvimento.</strong> Sistema de gestão para assistências técnicas. A versão atual permite cadastrar, listar, buscar, atualizar e excluir clientes pelo terminal, com armazenamento em memória.</p>
+                </article>
+            </div>
+        </section>
+
         <section id="sobre" class="secao sobre">
 <div class="perfilVisual"><div class="retrato"><img class="fotoPerfil" src="imagens/fotoPerfil.jpeg" alt="Foto de João Paulo Padilha"></div><p>Java, backend e aprendizado contínuo.</p></div>
             <div class="sobreTexto">
@@ -81,73 +125,6 @@
             <div class="mapa">
 
             <small>Foco de desenvolvimento</small><strong>Backend com Java. <br>Visão de ponta a ponta.</strong><p>APIs, dados e interfaces conectadas nos meus projetos.</p><div class="atalhosTecnologia"><button data-tecnologia="Java">Java</button><button data-tecnologia="JavaScript">JavaScript</button><button data-tecnologia="PostgreSQL">PostgreSQL</button></div></div>
-        </section>
-
-        <section id="projetos" class="secao">
-            <h2>Projetos</h2><p class="introSecao">Projetos web e desktop, com detalhes sobre as tecnologias e acesso ao código-fonte.</p>
-            <div class="filtros" id="filtros" role="group" aria-label="Filtrar projetos" hidden></div>
-            <p class="resultadoFiltro" id="resultadoFiltro" role="status"></p>
-            <div class="controleVitrine" hidden>
-                <div id="seletorProjetos" role="group" aria-label="Escolher projeto"></div>
-                <div class="setasVitrine"><button id="projetoAnterior" aria-label="Projeto anterior">←</button><span id="posicaoProjeto" aria-live="polite"></span><button id="projetoSeguinte" aria-label="Próximo projeto">→</button></div>
-            </div>
-            <div class="projetos">
-                <!-- Para cada projeto, troque o título, a descrição, as tags e o link do GitHub -->
-
-<article class="card">
-                    <div class="amostra" aria-hidden="true"><img src="imagens/meuFavicon.png" alt=""><span>João Paulo<br>Ribas Padilha</span></div>
-                    <h3>Este portfólio</h3>
-                    <p>Site pessoal desenvolvido em HTML, CSS e JavaScript, com fundo animado de estrelas.</p>
-                    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-                    <a href="https://github.com/padilha77/meuPortfolio" target="_blank" rel="noopener">Ver código no GitHub</a>
-                </article>
-<article class="card" id="financeflow">
-    <h3>FinanceFlow</h3>
-
-    <img
-        src="imagens/financeflow-dashboard.png"
-        alt="Dashboard do FinanceFlow"
-        class="projetoImagem"
-        width="1440" height="1394"
-    >
-
-    <p>
-        Sistema full stack de controle financeiro pessoal,
-        desenvolvido com Java, Spring Boot e PostgreSQL.
-        Possui API REST, dashboard interativo e testes automatizados.
-    </p>
-
-    <ul class="tags">
-        <li>Java</li>
-        <li>Spring Boot</li>
-        <li>PostgreSQL</li>
-        <li>JUnit</li>
-        <li>JavaScript</li>
-    </ul>
-
-    <a href="https://github.com/padilha77/financeFlow"
-       target="_blank"
-       rel="noopener noreferrer">
-        Ver projeto no GitHub
-    </a>
-</article>
-
-
-                <article class="card" id="calculadora">
-                    <h3>Calculadora JavaFX</h3>
-                    <img class="projetoImagem calculadoraImagem" src="imagens/calculadora.png" alt="Calculadora JavaFX com visor escuro e operadores laranja">
-                    <p>Calculadora desktop inspirada no iOS, com suporte a teclado, porcentagens e operações encadeadas.</p>
-                    <ul class="tags"><li>Java</li><li>JavaFX</li><li>BigDecimal</li></ul>
-                    <a href="https://github.com/padilha77/calculadoraIOS" target="_blank" rel="noopener">Ver código no GitHub</a>
-                </article>
-                <article class="card" id="assistOS">
-                    <h3>AssistOS</h3>
-                    <div class="amostra amostraAssistOS" aria-hidden="true"><span>AssistOS<br><small>Gestão de clientes no terminal</small></span></div>
-                    <p><strong>Em desenvolvimento.</strong> Sistema de gestão para assistências técnicas. A versão atual permite cadastrar, listar, buscar, atualizar e excluir clientes pelo terminal, com armazenamento em memória.</p>
-                    <ul class="tags"><li>Java</li><li>POO</li><li>Collections</li></ul>
-                    <a href="https://github.com/padilha77/assistOS" target="_blank" rel="noopener">Acompanhar no GitHub</a>
-                </article>
-            </div>
         </section>
 
         <section id="contato" class="secao">
