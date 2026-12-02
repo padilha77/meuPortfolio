@@ -14,23 +14,21 @@
 <body>
     <canvas id="estrelas" aria-hidden="true"></canvas>
 
-    <div class="topo">
-    <a class="assinatura" href="#inicio"><img src="imagens/meuFavicon.png" alt="">João Paulo Ribas Padilha</a>
-    <button class="menuBtn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
-        <span></span><span></span><span></span>
-    </button>
 
-    <nav class="menu" id="menu" aria-label="Navegação principal">
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre mim</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
-    </nav>
-    <button class="temaBtn" id="temaBtn" type="button" aria-label="Ativar tema claro" title="Ativar tema claro" hidden>
+    <header class="topo">
+        <div class="conteiner barra">
+            <a class="assinatura" href="#inicio">dev<span>jota</span></a>
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre">Sobre mim</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <button class="temaBtn" id="temaBtn" type="button" aria-label="Ativar tema claro" title="Ativar tema claro" hidden>
         <svg class="iconeSol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         <svg class="iconeLua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 14.5A9 9 0 0 1 9.5 3.3 9 9 0 1 0 20.7 14.5Z"/></svg>
     </button>
-    </div>
+        </div>
+    </header>
 
     <header class="hero" id="inicio">
         <div class="apresentacao"><p class="disponibilidade"><span aria-hidden="true"></span>Em busca da primeira oportunidade</p><h1 class="nome" aria-label="João Paulo Ribas Padilha"><span class="linha">João Paulo</span><span class="linha">Ribas Padilha</span></h1>

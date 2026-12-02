@@ -152,41 +152,6 @@ function digitar() {
 campo.textContent = "";
 setTimeout(digitar, 2600);
 
-/* Menu */
-const botao = document.getElementById("menuBtn");
-const menu = document.getElementById("menu");
-
-function alternarMenu(abrir) {
-  menu.classList.toggle("aberto", abrir);
-  botao.setAttribute("aria-expanded", abrir);
-  botao.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
-}
-botao.addEventListener("click", () => alternarMenu(!menu.classList.contains("aberto")));
-menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => alternarMenu(false)));
-document.addEventListener("keydown", e => { if (e.key === "Escape") alternarMenu(false); });
-
-/* A navegação acompanha a seção que ocupa o início da tela. */
-const destinos = [...menu.querySelectorAll("a")].map(link => ({
-  link,
-  secao: document.querySelector(link.hash)
-}));
-function atualizarDestino() {
-  let atual = destinos[0];
-  for (const destino of destinos) {
-    if (destino.secao.getBoundingClientRect().top <= window.innerHeight * 0.35) atual = destino;
-  }
-  if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
-    atual = destinos[destinos.length - 1];
-  }
-  for (const destino of destinos) {
-    if (destino === atual) destino.link.setAttribute("aria-current", "location");
-    else destino.link.removeAttribute("aria-current");
-  }
-}
-window.addEventListener("scroll", atualizarDestino, { passive: true });
-window.addEventListener("resize", atualizarDestino);
-atualizarDestino();
-
 const temaBtn = document.getElementById("temaBtn");
 function aplicarTema(claro) {
   document.documentElement.dataset.tema = claro ? "claro" : "escuro";

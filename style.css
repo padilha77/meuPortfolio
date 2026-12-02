@@ -63,3 +63,43 @@ img { display: block; max-width: 100%; }
   margin-top: .65rem;
   color: var(--suave);
 }
+
+.topo {
+  border-bottom: 1px solid var(--borda);
+  background: var(--fundo);
+}
+
+.barra, .menu {
+  display: flex;
+  align-items: center;
+}
+
+.barra { min-height: 4rem; gap: 1.5rem; }
+
+.assinatura {
+  font: 700 1.2rem/1 var(--titulo);
+  letter-spacing: -.06em;
+  margin-right: auto;
+}
+
+.assinatura span { color: var(--azul); }
+
+.menu { gap: 1.5rem; color: var(--suave); font-size: .8rem; }
+.menu a { padding-block: .5rem; }
+.menu a:hover { color: var(--azul); }
+
+.temaBtn {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid var(--borda);
+  border-radius: .45rem;
+  background: var(--superficie);
+}
+
+.temaBtn:hover { color: var(--azul); border-color: var(--azul); }
+.temaBtn svg { width: 1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.iconeLua, [data-tema="claro"] .iconeSol { display: none; }
+[data-tema="claro"] .iconeLua { display: block; }
