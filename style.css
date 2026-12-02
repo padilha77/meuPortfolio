@@ -438,3 +438,23 @@ img { display: block; max-width: 100%; }
   .menu { order: 1; flex-basis: 100%; }
   .estadoProjeto { font-size: .61rem; }
 }
+
+.pular {
+  position: absolute;
+  z-index: 1;
+  top: .5rem;
+  left: .5rem;
+  padding: .55rem .85rem;
+  border-radius: .4rem;
+  background: var(--superficie);
+  transform: translateY(calc(-100% - .75rem));
+}
+
+.pular:focus { transform: none; }
+
+:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card { transition: none; }
+}
