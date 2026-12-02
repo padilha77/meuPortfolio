@@ -312,3 +312,52 @@ img { display: block; max-width: 100%; }
 }
 
 .resultadoFiltro:empty { margin: 0; }
+
+.abrirDetalhes, .fecharDetalhes {
+  border: 0;
+  padding: .3rem 0;
+  background: transparent;
+  color: var(--azul);
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.abrirDetalhes { margin-top: auto; }
+.abrirDetalhes:hover, .fecharDetalhes:hover { text-decoration: underline; }
+
+.detalhesProjeto {
+  width: min(38rem, calc(100% - 2rem));
+  max-height: 90dvh;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  border: 1px solid var(--borda);
+  border-radius: .75rem;
+  background: var(--superficie);
+  color: var(--texto);
+}
+
+.detalhesProjeto::backdrop { background: #040913c9; }
+.detalhesProjeto form { display: flex; justify-content: end; }
+.detalhesProjeto h2 { font-family: var(--titulo); font-size: 1.65rem; }
+.detalhesProjeto > :not(form, h2) { margin-top: .85rem; }
+.detalhesProjeto p { color: var(--suave); }
+
+#imagemDetalhes img {
+  width: auto;
+  height: auto;
+  max-height: 26rem;
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: .4rem;
+}
+
+.amostra {
+  display: grid;
+  gap: .25rem;
+  padding: 1rem;
+  border: 1px solid var(--borda);
+  border-radius: .4rem;
+  background: var(--superficie-ativa);
+}
+
+.amostra strong { color: var(--azul); font-size: 1.05rem; }
+.descricaoExtra { margin-top: .85rem; }

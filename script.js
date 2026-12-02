@@ -46,3 +46,38 @@ filtro.addEventListener("change", () => {
 });
 
 document.getElementById("filtroProjetos").hidden = false;
+
+const detalhes = document.getElementById("detalhesProjeto");
+const tituloDetalhes = document.getElementById("tituloDetalhes");
+const textoDetalhes = document.getElementById("textoDetalhes");
+const tagsDetalhes = document.getElementById("tagsDetalhes");
+const imagemDetalhes = document.getElementById("imagemDetalhes");
+const linkDetalhes = document.getElementById("linkDetalhes");
+
+for (const card of cards) {
+  const titulo = card.querySelector("h3").textContent;
+  const botao = document.createElement("button");
+  botao.className = "abrirDetalhes";
+  botao.type = "button";
+  botao.textContent = "Ver detalhes";
+  botao.setAttribute("aria-label", "Ver detalhes de " + titulo);
+  botao.setAttribute("aria-haspopup", "dialog");
+  botao.addEventListener("click", () => {
+    tituloDetalhes.textContent = titulo;
+    textoDetalhes.textContent = card.querySelector(".descricaoCard").textContent;
+    tagsDetalhes.replaceChildren(...[...card.querySelectorAll(".tags li")].map(tag => tag.cloneNode(true)));
+    imagemDetalhes.replaceChildren(card.querySelector("template").content.cloneNode(true));
+    linkDetalhes.href = card.querySelector(".repositorio").href;
+    detalhes.showModal();
+  });
+  card.appendChild(botao);
+}
+
+detalhes.addEventListener("click", evento => {
+  if (evento.target !== detalhes) return;
+  const area = detalhes.getBoundingClientRect();
+  if (evento.clientX < area.left || evento.clientX > area.right ||
+      evento.clientY < area.top || evento.clientY > area.bottom) {
+    detalhes.close();
+  }
+});

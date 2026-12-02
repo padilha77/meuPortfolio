@@ -150,13 +150,14 @@
         </section>
     </main>
 
+
     <dialog class="detalhesProjeto" id="detalhesProjeto" aria-labelledby="tituloDetalhes">
-        <form method="dialog"><button class="fecharDetalhes" aria-label="Fechar detalhes">Fechar ×</button></form>
+        <form method="dialog"><button class="fecharDetalhes" autofocus>Fechar <span aria-hidden="true">×</span></button></form>
         <h2 id="tituloDetalhes"></h2>
-        <div id="imagemDetalhes"></div>
+        <ul class="tags" id="tagsDetalhes" aria-label="Tecnologias"></ul>
         <p id="textoDetalhes"></p>
-        <ul class="tags" id="tagsDetalhes"></ul>
-        <a id="linkDetalhes" target="_blank" rel="noopener">Ver código no GitHub</a>
+        <div id="imagemDetalhes"></div>
+        <a class="botaoPrincipal" id="linkDetalhes" target="_blank" rel="noopener">Ver no GitHub <span aria-hidden="true">↗</span></a>
     </dialog>
     <footer>© 2026 João Paulo Ribas Padilha</footer>
 
