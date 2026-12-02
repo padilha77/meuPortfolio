@@ -390,3 +390,22 @@ img { display: block; max-width: 100%; }
 
 .skills button:not(:disabled):hover { text-decoration: underline; }
 .skills button:disabled { cursor: inherit; }
+
+.contato {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: clamp(1.15rem, 4vw, 2rem);
+  border: 1px solid var(--borda);
+  border-radius: .7rem;
+  background: var(--superficie);
+}
+
+.contatos { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
+.contatos li { white-space: nowrap; }
+.contatos a { color: var(--azul); font-size: .79rem; }
+.contatos a:hover, .rodape a:hover { text-decoration: underline; }
+
+.rodape { padding-block: 2rem; color: var(--suave); font-size: .72rem; }
+.rodape .conteiner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; }
